@@ -1,0 +1,67 @@
+﻿<Page
+    x:Class="TasteOfUganda.HomePage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:TasteOfUganda"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid>
+       
+        <StackPanel Background="Beige" Margin="10" CornerRadius="20">
+            <TextBlock Text="Discover Our Delicious Menu" FontSize="30" FontWeight="ExtraBold" Margin="20" HorizontalAlignment="Center"/>
+            <StackPanel Background="White" CornerRadius="20" Height="auto" Margin="20">
+                <Hub Orientation="Horizontal" HorizontalAlignment="Center">
+                    <HubSection Header="🍈 Featured Dish">
+                        <DataTemplate>
+                            <StackPanel Margin="10">
+                                <Border CornerRadius="20" Width="350" Height="200">
+                                    <Image Source="/Assets/meats.jpg"  Stretch="UniformToFill"/>
+                                </Border>
+                                
+                                <TextBlock Text="Delicous Spaghetti Bolognese" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+                                <TextBlock Padding="10">
+                                    Savor the rich flavors of Homemade tomato sauce combined<LineBreak></LineBreak>
+                                    with fres herbs and perfectly cooked pasta.
+                                </TextBlock>
+                            </StackPanel>
+                        </DataTemplate>
+                    </HubSection>
+
+                    <HubSection Header="🍺 Today's Special Drink" FontWeight="Bold">
+                        <DataTemplate>
+                            <StackPanel Margin="0,10,10,10">
+                                <Border Width="350" Height="200" CornerRadius="20">
+                                    <Image Source="/Assets/drinks.jpg" Stretch="UniformToFill" />
+                                </Border>
+                                
+                                <TextBlock Text="Refreshing Mango Smoothie" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+                                <TextBlock Padding="10" FontWeight="Normal">A blend of ripe frsh cream and a dash of mint to<LineBreak></LineBreak>quench your thirst.</TextBlock>
+                            </StackPanel>
+                        </DataTemplate>
+                    </HubSection>
+                    <HubSection Header="🍰 Dessert">
+                        <DataTemplate>
+                            <StackPanel Margin="0,10,0,10">
+                                <Border Width="350" Height="200" CornerRadius="20">
+                                    <Image Source="/Assets/desserts.jpg" Stretch="UniformToFill" />
+                                </Border>
+                                <TextBlock Text="Decadent Chocolate Cake" HorizontalAlignment="Center" FontWeight="Bold" FontSize="20"/>
+                                <TextBlock Padding="10">A melt-in-your-mouth  chocolate cake with layers of dark <LineBreak></LineBreak>rich chocolate and silky creams.</TextBlock>
+
+                            </StackPanel>
+                        </DataTemplate>
+                        
+                    </HubSection>
+                </Hub>
+            </StackPanel>
+            
+
+        </StackPanel>
+
+        
+
+    </Grid>
+</Page>

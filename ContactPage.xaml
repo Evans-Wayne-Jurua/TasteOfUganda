@@ -1,0 +1,36 @@
+﻿<Page
+    x:Class="TasteOfUganda.ContactPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:TasteOfUganda"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid Background="Beige">
+        <Pivot Title="Contact Us">
+            <PivotItem Header="Contact Info">
+                <StackPanel Background="White" Margin="5">
+                    <TextBlock HorizontalAlignment="Center" Margin="0,250,0,250">
+                        ⚽ @rose_ <LineBreak></LineBreak> 
+                        @rosenamubiru
+                    </TextBlock>
+                </StackPanel>
+            </PivotItem>
+
+            <PivotItem Header="Social Media">
+                <StackPanel Background="White">
+                    <TextBlock HorizontalAlignment="Center" Margin="0,250,0,250">
+                        ✉️ rose@isbat.com <LineBreak></LineBreak> 
+                        📞 +256 756 733 321
+                    </TextBlock>
+                </StackPanel>
+            </PivotItem>
+
+
+        </Pivot>
+
+
+    </Grid>
+</Page>
